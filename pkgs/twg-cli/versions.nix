@@ -1,11 +1,11 @@
 {
-  version = "1.4.8";
+  version = "1.5.0";
 
   # From https://teamwork-graph.atlassian.com/cli/SHA256SUMS-v<version>, converted to SRI.
   hashes = {
-    x86_64-linux = "sha256-pUj75G+T3Y/5A4pBa2BrG1bhPb3/vfwbKDzgqBxBOBA=";
-    aarch64-linux = "sha256-sY2BYsVXaNQFZDSlSbNyDKPGX50Fl6G8OHSYZNwBN7A=";
-    x86_64-darwin = "sha256-dJnvCWcYy0G3l8kX0mAw8H01kQHVEs9RutPU9lzQPA4=";
-    aarch64-darwin = "sha256-XgcY4wr0Q+bGkGcLwJVRmDP1dX6baWPUPU1XxPN2/jU=";
+    x86_64-linux = "sha256-4+LI33PMj5TGow9kCsxmjn4KIB5a11zkuRUJhf4Rc74=";
+    aarch64-linux = "sha256-WIBg5cuuVrZY6a7s6gy1Opm91u3t+wiNM2kcSU0Emho=";
+    x86_64-darwin = "sha256-1onuXiTUdiaKaj5FzfInViNJ+EaCiR69Ng331/7gDsE=";
+    aarch64-darwin = "sha256-LwimiyobS/m4JXJ8qxvNQmyzJJrR/NNop9w5fsFvG60=";
   };
 }
